@@ -10,4 +10,7 @@
 | 4    | Liens de navigation qui chevauchent le texte, zones mal dimensionnées | `display: inline` : le padding vertical déborde sans changer la hauteur de la ligne | `display: inline-block`                      |
 | 5    | Encart par-dessus le texte                                   | `.encart` en `position: absolute` avec `top: 120px` : il est placé sans tenir compte du texte | Supprimer `position`, `top`, `right`         |
 | 6    | Pied trop large, barre horizontale                           | `width: 100%` + `padding: 20px` = 100 % + 40 px              | Supprimer `width: 100%`                      |
-| 7    | Étiquette étroite (32 px)                                    | `width: 100px` ignorée sur un élément en ligne               | `display: inline-block`                      |
+| 7    | Étiquette étroite (32 px)                                    | `width: 100px` ignorée sur un élément en ligne.              | `display: inline-block`                      |
+
+
+
