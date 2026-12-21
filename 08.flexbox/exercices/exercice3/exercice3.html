@@ -1,0 +1,45 @@
+<head>
+    <style>
+        .conteneur {
+            display: flex;
+            width: 600px;
+            border: 2px solid #333;
+            box-sizing: content-box;
+        }
+        .b {
+            width: 100px;
+            height: 60px;
+            background: #b197fc;
+        }
+        .flex-start    { justify-content: flex-start; }
+        .flex-end      { justify-content: flex-end; }
+        .center        { justify-content: center; }
+        .space-between { justify-content: space-between; }
+        .space-around  { justify-content: space-around; }
+        .space-evenly  { justify-content: space-evenly; }
+        .avec-gap      { justify-content: flex-start; gap: 30px; }
+    </style>
+</head>
+<body>
+    <h2>flex-start</h2>
+    <div class="conteneur flex-start"><div class="b">1</div><div class="b">2</div><div class="b">3</div><div class="b">4</div></div>
+
+    <h2>flex-end</h2>
+    <div class="conteneur flex-end"><div class="b">1</div><div class="b">2</div><div class="b">3</div><div class="b">4</div></div>
+
+    <h2>center</h2>
+    <div class="conteneur center"><div class="b">1</div><div class="b">2</div><div class="b">3</div><div class="b">4</div></div>
+
+    <h2>space-between</h2>
+    <div class="conteneur space-between"><div class="b">1</div><div class="b">2</div><div class="b">3</div><div class="b">4</div></div>
+
+    <h2>space-around</h2>
+    <div class="conteneur space-around"><div class="b">1</div><div class="b">2</div><div class="b">3</div><div class="b">4</div></div>
+
+    <h2>space-evenly</h2>
+    <div class="conteneur space-evenly"><div class="b">1</div><div class="b">2</div><div class="b">3</div><div class="b">4</div></div>
+
+    <h2>flex-start + gap: 30px</h2>
+    <div class="conteneur avec-gap"><div class="b">1</div><div class="b">2</div><div class="b">3</div><div class="b">4</div></div>
+</body>
+
