@@ -1,4 +1,3 @@
-
 .conteneur {
     display: grid;
     width: 600px;
@@ -10,9 +9,8 @@
     background: #fde8c8;
     padding: 8px;
 }
- 
+
 .a { grid-template-columns: repeat(3, 200px); }
 .b { grid-template-columns: repeat(3, 33%); }
 .c { grid-template-columns: repeat(3, 1fr); }
 .d { grid-template-columns: 200px 1fr 2fr; }
- 
